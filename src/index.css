@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap');
+
+:root {
+  --paper: #f7f2e8;
+  --paper-deep: #efe4d3;
+  --ink: #544331;
+  --ink-strong: #2f2419;
+  --ink-muted: #7b6854;
+  --hazard: #c9783c;
+  --timber: #846046;
+  --good-ink: #31533d;
+  --watch-ink: #926503;
+  --danger-ink: #983723;
+  --line-soft: rgba(96, 73, 48, 0.13);
+  --mono: 'IBM Plex Mono', monospace;
+
+  font: 16px/1.6 'Zen Kaku Gothic New', sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(201, 120, 60, 0.12), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(110, 131, 111, 0.12), transparent 24%),
+    linear-gradient(180deg, #f7f1e7, #efe3d3);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(109, 86, 57, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(109, 86, 57, 0.03) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+strong {
+  color: var(--ink-strong);
+}
+
+h1 {
+  margin: 10px 0 12px;
+  font-size: clamp(2.2rem, 5vw, 4.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+}
+
+h3 {
+  font-size: 1.06rem;
+}
+
+a,
+button,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+textarea {
+  font: inherit;
+}

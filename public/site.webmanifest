@@ -1,0 +1,16 @@
+{
+  "name": "内見ふるい分けメモ",
+  "short_name": "内見メモ",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#f7f2e8",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
